@@ -39,10 +39,18 @@ pdftoppm -h
 
 ## Instalação do projeto
 
+1. Clone o projeto:
+```
 git clone https://github.com/AndersonDutra7/convertorPDF.git
+```
+2. Abra o projeto ou entre na apsta:
+```
 cd convertorPDF
+```
+3. Instale o node.js:
+```
 npm install
-
+```
 ## Como usar
 
 O script pode receber **caminhos relativos ou absolutos** para o arquivo PDF.
@@ -80,28 +88,18 @@ As imagens serão geradas automaticamente na pasta:
 
 output/
 
-
 📌 A pasta output/ é criada localmente durante a execução do script e não é versionada no GitHub.
-
-node converter.js caminho/do/arquivo.pdf nome_saida
-
-Exemplo
-node converter.js diploma.pdf diploma
-
-As imagens serão geradas automaticamente na pasta:
-
-# output/
-
-📌 A pasta output/ é criada localmente e não é versionada no GitHub.
 
 ## Estrutura do projeto
 
+```
 convertorPDF/
 ├── converter.js
 ├── output/ # gerada automaticamente (ignorada pelo Git)
 ├── package.json
 ├── package-lock.json
 └── .gitignore
+```
 
 ⚠️ Observações
 
